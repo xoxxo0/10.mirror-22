@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>永遠不會停止的雨｜第二魔君・憂愁魔</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="edge"></div><div id="vig"></div><div id="fade"></div>
+
+<div id="zone"></div>
+<div id="count">記憶碎片　<b id="cnt">0</b> / 6</div>
+<div id="cross"></div>
+<div id="prompt"></div>
+<div id="narr"><p id="ntext"></p></div>
+
+<button id="snd" type="button" aria-pressed="true">♪ 開</button>
+<button id="menubtn" class="tbtn" type="button" aria-label="選單">☰</button>
+<button id="bagbtn" class="tbtn" type="button" aria-label="背包">◇</button>
+
+<div id="look"></div>
+<div id="joy"><i></i></div>
+<button id="actbtn" type="button">互動</button>
+<button id="runbtn" type="button">跑</button>
+
+<div id="pause" class="ov">
+  <h2>暫停</h2>
+  <button id="p-resume" type="button">繼續遊戲</button>
+  <button id="p-help" type="button">操作方式</button>
+  <button id="p-inv" type="button">已收集物品</button>
+  <button id="p-restart" type="button">重新開始</button>
+  <button id="p-home" type="button">返回首頁</button>
+  <div id="help">
+    <p><b>電腦</b>　W A S D 移動　滑鼠 轉視角　Shift 加速<br>E 互動　I 背包　ESC 暫停　M 音效</p>
+    <p><b>手機</b>　左下搖桿移動　右側滑動轉視角<br>靠近物件時按「互動」</p>
+  </div>
+</div>
+
+<div id="inv" class="ov">
+  <h2>記憶碎片</h2>
+  <div id="slots"></div>
+  <button id="inv-close" type="button">回到夢境</button>
+</div>
+
+<div id="start" class="ov show">
+  <h1>永遠不會停止的雨</h1>
+  <p class="sub">降伏十魔軍・第二魔君</p>
+  <p class="hint">這裡沒有戰鬥，也沒有敵人。<br>走一走，看一看，找找散落在雨中的東西。<br>建議戴上耳機。</p>
+  <button id="begin" type="button">進入夢境</button>
+</div>
+
+<div id="end" class="ov">
+  <p class="e1">第二魔君｜憂愁魔</p>
+  <p class="e2">轉化之道：布施</p>
+  <p class="e3">能捨一分，便得一分。</p>
+  <div class="btns"><button id="e-again" type="button">重新走一次</button><button id="e-menu" type="button">返回十魔軍選單</button></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
